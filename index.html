@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Shopping Store</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Mini Shopping Store</h1>
+        <p>Find your favourite products</p>
+    </header>
+
+    <main class="container">
+
+        <section class="products-section">
+            <h2>Our Products</h2>
+            <div id="productList" class="product-grid">
+                <!-- Products will be displayed here -->
+            </div>
+        </section>
+
+        <section class="cart-section">
+            <h2>Shopping Cart</h2>
+
+            <p>Items: <span id="cartCount">0</span></p>
+
+            <div id="cartItems">
+                <!-- Cart items will be displayed here -->
+            </div>
+
+            <div class="cart-summary">
+                <p>Subtotal: <span id="subtotal">₹0</span></p>
+                <p>Delivery: <span id="delivery">₹0</span></p>
+                <h3>Total: <span id="total">₹0</span></h3>
+
+                <button id="checkoutBtn">Checkout</button>
+            </div>
+        </section>
+
+    </main>
+
+    <dialog id="checkoutDialog">
+        <h2>Order Summary</h2>
+        <div id="checkoutDetails"></div>
+        <p id="checkoutTotal"></p>
+        <p>This is a demo checkout. No payment will be taken.</p>
+        <button id="closeDialog">Close</button>
+    </dialog>
+
+    <footer>
+        <p>© 2026 Mini Shopping Store</p>
+    </footer>
+
+</body>
+</html>
